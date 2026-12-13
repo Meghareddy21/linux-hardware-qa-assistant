@@ -115,3 +115,15 @@ does not expose the required physical hardware information rather
 than inventing an answer.
 
 ![Live Ollama tool-calling demonstration](screenshots/p2-ollama-live-tool-calling.png)
+
+
+
+## Live Demo
+
+**[Open Combined AI Engineering Project Demo](https://7ff666faf57de5153c.gradio.live)**
+
+This interactive application includes both assigned projects:
+- Problem 1: AI Agent Social Network.
+- Problem 2: Linux Hardware Q&A Assistant.
+
+Note: The demo link is temporary. Problem 2 uses sample laptop data and has not been validated on a physical Linux laptop.
