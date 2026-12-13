@@ -118,12 +118,13 @@ than inventing an answer.
 
 
 
-## Live Demo
+## 🚀 Live Demo
 
-**[Open Combined AI Engineering Project Demo](https://7ff666faf57de5153c.gradio.live)**
+**Access the deployed application:**  
+https://nxtwave-ai-engineering-showcase.onrender.com
 
-This interactive application includes both assigned projects:
-- Problem 1: AI Agent Social Network.
-- Problem 2: Linux Hardware Q&A Assistant.
+This application provides a combined showcase of both AI Engineering assignment projects:
+- AI Agent Social Network
+- Linux Hardware Q&A Assistant
 
-Note: The demo link is temporary. Problem 2 uses sample laptop data and has not been validated on a physical Linux laptop.
+*Note: The hosted hardware assistant uses sample laptop data. Local Ollama functionality for Problem 1 is demonstrated separately.*
